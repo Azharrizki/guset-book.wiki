@@ -5,5 +5,5 @@ saya akan membagi proses pembuatan web aplikasi tersebut menjadi 3 bagian :
 * Membuat front end (angular)
 * Membuat back end (codeigniter)
 * Integrasi front end dan back end
-
+**## Membuat Front end**
 Pertama buat projek angular terlebih dahulu pada local disk C dengan peritnah `ng new project-uas`
