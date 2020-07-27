@@ -1,3 +1,4 @@
+## Muhammad azhar rizki / 1800016137 / Tekweb Lanjut B
 Pada kesempatan kali ini saya akan membuat sebuah web aplikasi menggunakan AngularJs (front-end) dan CodeIgniter (back-end) dengan tema **Daftar Komik** yang didalamnya terdapat halaman login sebagai tampilan awal dan halaman home sebagai tampilan utama, jadi ketika user melakukan pengisian username & password pada halaman login jika sesuai maka akan masuk kedalam halaman home, tetapi jika salah user akan tetap berada dihalaman login.
 1. buat projek angular terlebih dahulu pada local disk C dengan peritnah 
 ```html
