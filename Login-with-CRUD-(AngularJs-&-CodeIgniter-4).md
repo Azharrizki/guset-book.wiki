@@ -10,4 +10,7 @@ saya akan membagi proses pembuatan web aplikasi tersebut menjadi 3 bagian :
 ![Screenshot (137)](https://user-images.githubusercontent.com/58629176/88521374-05515000-d01f-11ea-893a-be296e24362d.png)
 2. install material design pada projek angular kita dengan perintah `ng add @angular/material`
 ![Screenshot (138)](https://user-images.githubusercontent.com/58629176/88523265-dc7e8a00-d021-11ea-9d93-ad2cc4ea4bda.png)
+3. buat component baru hapus, home, login, tambah dengan perintah
+`ng g c hapus`
+`ng g c login`
 
