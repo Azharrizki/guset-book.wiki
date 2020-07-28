@@ -20,10 +20,10 @@ ng g c hapus // untuk dialog hapus
 ```
 dan hasil foldernya akan seperti ini
 ![Screenshot (139)](https://user-images.githubusercontent.com/58629176/88528556-f96a8b80-d028-11ea-90cf-02916d3757fe.png)
-4. buat file _material.ts_ pada folder _app_ lalu masukan code berikut
+4. buat file `material.ts` pada folder `app` lalu masukan code berikut
 ![image](https://user-images.githubusercontent.com/58629176/88531588-43ee0700-d02d-11ea-8242-68b3fe063a28.png)
 ![image](https://user-images.githubusercontent.com/58629176/88531612-4f413280-d02d-11ea-9f9d-a279c4bda39d.png)
-5. setelah itu pada _app.module.ts_ masukan code seperti berikut
+5. setelah itu pada `app.module.ts` masukan code seperti berikut
 ![Screenshot (141)](https://user-images.githubusercontent.com/58629176/88544073-0dbb8200-d043-11ea-94a5-0dbf86037583.png)
 6. atur routingnya seperti berikut
 ![Screenshot (143)](https://user-images.githubusercontent.com/58629176/88544077-0e541880-d043-11ea-9c92-1cfa0203b008.png)
