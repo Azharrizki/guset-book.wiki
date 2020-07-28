@@ -31,7 +31,7 @@ dan hasil foldernya akan seperti ini
 ![Screenshot (144)](https://user-images.githubusercontent.com/58629176/88544080-0f854580-d043-11ea-97a6-c23e5ec6f10f.png)
 8. codingan untuk `login.component.html` 
 ![Screenshot (145)](https://user-images.githubusercontent.com/58629176/88544082-101ddc00-d043-11ea-875e-396b848650d4.png)
-9. tambahkan fungsi masuk pada `login.component.ts` seperti gambar berikut
+9. tambahkan fungsi masuk pada `login.component.ts` seperti gambar berikut, ketika usernamenya _azhar_ dan passwordnya _1_ maka akn direct ke halaman home tetapi jika username dan password salah maka akan tetap berada pada halaman login
 ![Screenshot (146)](https://user-images.githubusercontent.com/58629176/88544086-114f0900-d043-11ea-897d-13c716958b64.png)
 10. codingan untuk `login.component.css`
 ![Screenshot (147)](https://user-images.githubusercontent.com/58629176/88544038-05634700-d043-11ea-8074-d6e6270441f4.png)
